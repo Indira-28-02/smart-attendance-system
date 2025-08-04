@@ -1,0 +1,15 @@
+# Ignore Python venv
+venv/
+__pycache__/
+*.pyc
+
+# Ignore face images and models
+known_faces/
+*.h5
+*.jpg
+*.png
+*.jpeg
+.deepface/
+
+# VS Code stuff
+.vscode/
